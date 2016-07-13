@@ -1,3 +1,4 @@
+
 # GizmoAPI
 
 ## Table of Contents
@@ -1647,7 +1648,7 @@ HostRepository::findBy( array $criteria, boolean $caseSensitive = false, integer
 
 **Return Value:**
 
-Returns array of model instances. Throws Exception on error.
+Returns array of model instances.
 
 
 
@@ -1674,7 +1675,7 @@ HostRepository::findOneBy( array $criteria, boolean $caseSensitive = false ): \P
 
 **Return Value:**
 
-Returns the first model entry found on current criteria. Returns null if none is found. Throws Exception on error.
+Returns the first model entry found on current criteria. Returns null if none is found.
 
 
 
@@ -1700,7 +1701,7 @@ HostRepository::get( integer $id ): \Pisa\GizmoAPI\Repositories\Model|null
 
 **Return Value:**
 
-Returns model. If no model is found, returns null. Throws Exception on error.
+Returns model. If no model is found, returns null.
 
 
 
@@ -2426,7 +2427,7 @@ NewsRepository::findBy( array $criteria, boolean $caseSensitive = false, integer
 
 **Return Value:**
 
-Returns array of model instances. Throws Exception on error.
+Returns array of model instances.
 
 
 
@@ -2453,7 +2454,7 @@ NewsRepository::findOneBy( array $criteria, boolean $caseSensitive = false ): \P
 
 **Return Value:**
 
-Returns the first model entry found on current criteria. Returns null if none is found. Throws Exception on error.
+Returns the first model entry found on current criteria. Returns null if none is found.
 
 
 
@@ -2479,7 +2480,7 @@ NewsRepository::get( integer $id ): \Pisa\GizmoAPI\Repositories\Model|null
 
 **Return Value:**
 
-Returns model. If no model is found, returns null. Throws Exception on error.
+Returns model. If no model is found, returns null.
 
 
 
@@ -2843,7 +2844,7 @@ SessionRepository::findBy( array $criteria, boolean $caseSensitive = false, inte
 
 **Return Value:**
 
-Returns array of model instances. Throws Exception on error.
+Returns array of model instances.
 
 
 
@@ -2870,7 +2871,7 @@ SessionRepository::findOneBy( array $criteria, boolean $caseSensitive = false ):
 
 **Return Value:**
 
-Returns the first model entry found on current criteria. Returns null if none is found. Throws Exception on error.
+Returns the first model entry found on current criteria. Returns null if none is found.
 
 
 
@@ -2896,7 +2897,7 @@ SessionRepository::get( integer $id ): \Pisa\GizmoAPI\Repositories\Model|null
 
 **Return Value:**
 
-Returns model. If no model is found, returns null. Throws Exception on error.
+Returns model. If no model is found, returns null.
 
 
 
@@ -3879,7 +3880,7 @@ UserRepository::findBy( array $criteria, boolean $caseSensitive = false, integer
 
 **Return Value:**
 
-Returns array of model instances. Throws Exception on error.
+Returns array of model instances.
 
 
 
@@ -3906,7 +3907,7 @@ UserRepository::findOneBy( array $criteria, boolean $caseSensitive = false ): \P
 
 **Return Value:**
 
-Returns the first model entry found on current criteria. Returns null if none is found. Throws Exception on error.
+Returns the first model entry found on current criteria. Returns null if none is found.
 
 
 
@@ -3932,7 +3933,7 @@ UserRepository::get( integer $id ): \Pisa\GizmoAPI\Repositories\Model|null
 
 **Return Value:**
 
-Returns model. If no model is found, returns null. Throws Exception on error.
+Returns model. If no model is found, returns null.
 
 
 
@@ -4068,4 +4069,6 @@ Exception when an object validation fails
 --------
 > This document was automatically generated from source code comments on 2016-07-13 using [phpDocumentor](http://www.phpdoc.org/) and [cvuorinen/phpdoc-markdown-public](https://github.com/cvuorinen/phpdoc-markdown-public)
 
-> `vendor\bin\phpdoc.bat -d src\ -t docs\ --template="vendor/cvuorinen/phpdoc-markdown-public/data/templates/markdown-public" --title="GizmoAPI"`
+> ```
+vendor\bin\phpdoc.bat -d src\ -t docs\ --template="vendor/cvuorinen/phpdoc-markdown-public/data/templates/markdown-public" --title="GizmoAPI"
+```
